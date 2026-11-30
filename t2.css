@@ -260,6 +260,7 @@ a.form-contact-link-block:hover .label::after,a.form-contact-link-block:focus-vi
 .footer .footer-lower-container{margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.16)}
 .footer .fair-housing-logo{filter:brightness(0) invert(1);opacity:.75}
 .footer .rpme-logo{width:150px;max-width:none;height:auto;padding:14px 18px;border-radius:var(--t2-r3);background:#fff;box-shadow:var(--t2-sh7);box-sizing:content-box}
+.t2-award{display:block;width:112px;max-width:100%;height:auto}.footer .t2-award{filter:drop-shadow(0 0 1px rgba(255,255,255,.5))}@media (max-width:479px){.t2-award{width:96px}}
 @media (max-width:767px){.footer .rpme-logo{width:130px}}
 .other-hero-section,.thank-you-section{background:var(--t2-dots) 0 0/22px 22px,var(--t2-band)!important;padding:clamp(128px,14vw,176px) var(--t2-pad) clamp(56px,7vw,88px);font-family:var(--t2-sans)}
 .other-hero-section>.center-flex{width:100%;max-width:var(--t2-max);margin:0 auto;padding:0;align-items:flex-start;text-align:left}
