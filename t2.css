@@ -141,8 +141,8 @@ html.t2-scrolled .navbar{border-bottom-color:var(--t2-line);box-shadow:var(--t2-
 .t2-model-in.is-card .t2-model-cap:hover{background:var(--t2-navy);color:#fff;transform:translateY(-1px)}
 .t2-model-in.is-card .t2-model-cap:hover::after{transform:translateX(3px)}
 .t2-model-in.is-card .t2-pins{z-index:1}
-.t2-model-in.is-card .t2-model-img{max-height:none}
-.t2-model-in.is-card .t2-blds{position:absolute;inset:0;z-index:1}
+.t2-model-in.is-card .t2-model-img{display:block;max-height:none}
+.t2-model-in.is-card .t2-blds{position:absolute;inset:0;z-index:1;animation:t2-drift 26s var(--t2-ease) infinite alternate}
 .t2-model-in.is-card .t2-bld{position:absolute;display:block;pointer-events:none;text-decoration:none;outline:none}
 .t2-model-in.is-card .t2-bld-cut{position:absolute;inset:0;pointer-events:auto;cursor:pointer}
 .t2-model-in.is-card .t2-bld-cut img{display:block;width:100%;height:100%;opacity:0;transform:translateY(3%);transition:opacity .35s var(--t2-ease),transform .45s var(--t2-ease)}
@@ -153,7 +153,7 @@ html.t2-scrolled .navbar{border-bottom-color:var(--t2-line);box-shadow:var(--t2-
 .t2-hero-media:has(.t2-model-in.is-card){margin-right:0}
 @media (max-width:991px){.t2-hero-media:has(.t2-model-in.is-card){margin:12px 0 0}.t2-hero-media .t2-model-in.is-card .t2-model-img{max-height:none}}
 @media (max-width:767px){.t2-model-in.is-card{width:100%;margin-left:0}.t2-model-in.is-card .t2-model-cap{left:12px;bottom:12px;padding:11px 14px;font-size:14px}.t2-model-in.is-card .t2-pin small{display:none}}
-@media (prefers-reduced-motion:reduce){.t2-model-in.is-card .t2-model-img{animation:none}.t2-model-in.is-card .t2-bld-cut img,.t2-model-in.is-card .t2-bld b{transition:opacity .2s;transform:none!important}}
+@media (prefers-reduced-motion:reduce){.t2-model-in.is-card .t2-model-img,.t2-model-in.is-card .t2-blds{animation:none}.t2-model-in.is-card .t2-bld-cut img,.t2-model-in.is-card .t2-bld b{transition:opacity .2s;transform:none!important}}
 .t2-plans{background:#fff}
 .t2-plan-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
 .t2-plan{display:flex;flex-direction:column;color:inherit;text-decoration:none}
