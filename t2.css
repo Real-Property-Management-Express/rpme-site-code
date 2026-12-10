@@ -188,7 +188,7 @@ html.t2-scrolled .navbar{border-bottom-color:var(--t2-line);box-shadow:var(--t2-
 .t2-steps{background:#fff}
 .t2-step-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin:clamp(32px,4vw,48px) 0 0;padding:0;list-style:none;counter-reset:none}
 .t2-step{display:flex;flex-direction:column;align-items:flex-start;padding-top:24px;border-top:2px solid var(--t2-navy)}
-.t2-step-n{font-family:var(--t2-disp);font-weight:var(--t2-disp-w);font-size:clamp(44px,4vw,60px);line-height:1;color:var(--t2-acc)}
+.t2-step-n{font-family:var(--t2-disp);font-weight:var(--t2-disp-w);font-size:clamp(44px,4vw,60px);line-height:1;color:var(--t2-acc-dk)}
 .t2-step-h{margin:18px 0 8px;font:700 22px/1.25 var(--t2-sans);color:var(--t2-navy)}
 .t2-step-p{margin:0 0 22px;font:400 16px/1.6 var(--t2-sans);color:var(--t2-mut)}
 .t2-step .t2-link{margin-top:auto}
