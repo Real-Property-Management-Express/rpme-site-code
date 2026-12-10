@@ -1584,3 +1584,4 @@ html[data-t2-nav=dark] .navbar .button.nav-tour-cta:hover{background:var(--t2-ac
 html[data-t2-nav=dark] .navbar .menu-button{color:#fff}
 html[data-t2-nav=dark] .navbar .menu-button:hover,html[data-t2-nav=dark] .navbar .menu-button.w--open{background:rgba(255,255,255,.1)!important}
 html[data-t2-nav=dark] .navbar a:focus-visible{outline-color:var(--t2-acc)}
+html[data-t2-nav=dark] .navbar .menu-button .dropdown-icon{color:#fff}
