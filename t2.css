@@ -1505,6 +1505,7 @@ html[data-t2-preset=metro] .t2-phero:has(.t2-phero-img):not(:has(iframe,.t2-pher
 html[data-t2-preset=metro] .t2-phero:has(.t2-phero-img):not(:has(iframe,.t2-phero-map)):not(.t2-phero-split):not(.t2-phero-solo) .t2-phero-in>div:first-child{align-self:center;padding:clamp(40px,5vw,72px) clamp(28px,4vw,64px) clamp(40px,5vw,72px) max(var(--t2-pad),calc((100vw - var(--t2-max))/2))}
 html[data-t2-preset=metro] .t2-phero:has(.t2-phero-img):not(:has(iframe,.t2-phero-map)):not(.t2-phero-split):not(.t2-phero-solo) .t2-phero-media{position:relative;min-height:320px;overflow:hidden}
 html[data-t2-preset=metro] .t2-phero:has(.t2-phero-img):not(:has(iframe,.t2-phero-map)):not(.t2-phero-split):not(.t2-phero-solo) .t2-phero-img{position:absolute;inset:0;height:100%;aspect-ratio:auto;border-radius:0;box-shadow:none}
+html[data-t2-preset=metro] .t2-phero:has(.t2-phero-img):not(:has(iframe,.t2-phero-map)):not(.t2-phero-split):not(.t2-phero-solo) .t2-chip{left:28px;max-width:calc(100% - 56px)}
 html[data-t2-preset=metro] .t2-phero:has(.t2-phero-img):not(:has(iframe,.t2-phero-map)):not(.t2-phero-split):not(.t2-phero-solo) .t2-ph1{color:#fff;font-size:calc(clamp(36px,4vw,64px)*var(--t2-hs,1))}
 html[data-t2-preset=metro] .t2-phero:has(.t2-phero-img):not(:has(iframe,.t2-phero-map)):not(.t2-phero-split):not(.t2-phero-solo) .t2-tag{color:var(--t2-acc-lt)}
 html[data-t2-preset=metro] .t2-phero:has(.t2-phero-img):not(:has(iframe,.t2-phero-map)):not(.t2-phero-split):not(.t2-phero-solo) .t2-lead{color:rgba(255,255,255,.82)}
