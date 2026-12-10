@@ -1571,3 +1571,16 @@ html .t2-slides{position:relative}
 .t2-slide-nav button[aria-current]::before{background:#fff}
 .t2-slide-nav button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media (max-width:991px){html[data-t2-preset=metro] .t2-incl-i+.t2-incl-i::before{display:none}}
+html[data-t2-nav=dark] .navbar{background-color:var(--t2-navy-dk);-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-t2-nav=dark].t2-scrolled .navbar{border-bottom-color:rgba(255,255,255,.1);box-shadow:0 6px 24px rgba(0,0,0,.28)}
+html[data-t2-nav=dark] .navbar .nav-link{color:rgba(255,255,255,.92)}
+html[data-t2-nav=dark] .navbar .nav-link:hover{background:rgba(255,255,255,.08);color:#fff!important}
+html[data-t2-nav=dark] .navbar .nav-link.w--current{color:#fff!important;text-decoration-color:var(--t2-acc)}
+html[data-t2-nav=dark] .navbar .nav-menu{background:var(--t2-navy-dk);border-top-color:rgba(255,255,255,.1)}
+html[data-t2-nav=dark] .navbar .button.nav-call-cta{color:#fff}
+html[data-t2-nav=dark] .navbar .button.nav-call-cta:hover{background:rgba(255,255,255,.1)!important}
+html[data-t2-nav=dark] .navbar .button.nav-tour-cta{background:var(--t2-acc);color:var(--t2-on-acc)}
+html[data-t2-nav=dark] .navbar .button.nav-tour-cta:hover{background:var(--t2-acc-lt)!important;color:var(--t2-navy-dk)!important}
+html[data-t2-nav=dark] .navbar .menu-button{color:#fff}
+html[data-t2-nav=dark] .navbar .menu-button:hover,html[data-t2-nav=dark] .navbar .menu-button.w--open{background:rgba(255,255,255,.1)!important}
+html[data-t2-nav=dark] .navbar a:focus-visible{outline-color:var(--t2-acc)}
