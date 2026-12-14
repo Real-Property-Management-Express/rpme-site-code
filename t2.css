@@ -1647,11 +1647,11 @@ html[data-t2-preset=signal] .t2-plan-name{margin-top:20px;text-transform:upperca
 html[data-t2-preset=signal] .t2-plan-meta{font-weight:700;color:var(--t2-dk-ink)}
 html[data-t2-preset=signal] .t2-plan>:last-child{margin-bottom:22px}
 html[data-t2-preset=signal] .t2-plan-go{font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:14px;color:var(--t2-dk-ink)}
-html[data-t2-preset=signal] .t2-amen-list .t2-amen{border-radius:0;box-shadow:none!important;background:#fff;border:2px solid var(--t2-dk-ink)}
-html[data-t2-preset=signal] .t2-amen svg{color:var(--t2-acc)}
+html[data-t2-preset=signal] .t2-amenities .t2-amen-list .t2-amen.t2-amen,html[data-t2-preset=signal] .t2-amenities .t2-amen-list .t2-amen.t2-amen:nth-last-child(-n+2){border-radius:0;box-shadow:none!important;background:#fff;border:2px solid var(--t2-dk-ink);transform:none}
+html[data-t2-preset=signal] .t2-amenities .t2-amen-list .t2-amen .t2-ic{color:var(--t2-acc)}
 html[data-t2-preset=signal] .t2-amen-name{color:var(--t2-dk-ink);font-weight:700}
-html[data-t2-preset=signal] .t2-amen:hover{background:var(--t2-acc-surf,var(--t2-acc));color:var(--t2-acc-ink)}
-html[data-t2-preset=signal] .t2-amen:hover :is(svg,.t2-amen-name,.t2-amen-desc){color:var(--t2-acc-ink)}
+
+
 html[data-t2-preset=signal] .t2-gal-grid{gap:6px}
 html[data-t2-preset=signal] :is(.t2-gal-item,.t2-gal-item img,.t2-fcard,.t2-fcard img,.t2-split-img,.t2-hood-map,.t2-map){border-radius:0}
 
