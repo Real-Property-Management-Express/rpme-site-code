@@ -1667,3 +1667,4 @@ html[data-t2-preset=signal] .t2-eyebrow svg{display:none}
 html[data-t2-preset=signal] .t2-eyebrow::before{content:"";width:12px;height:12px;flex:none;background:var(--t2-acc)}
 @media (max-width:767px){html[data-t2-preset=signal] .t2-phero-media:has(>.t2-phero-img)::before{inset:12px -10px -12px 10px}}
 html[data-t2-hero=slab] .t2-hero:has(.t2-hero-img) .t2-hero-copy *{text-shadow:none}
+html[data-t2-preset=signal] .t2-plan-btns>.t2-3d.t2-3d{grid-column:1/-1;padding:0 12px}html[data-t2-preset=signal] .t2-plan-btns .t2-btn{padding:0 10px;letter-spacing:.04em;white-space:normal;text-align:center;line-height:1.2}
