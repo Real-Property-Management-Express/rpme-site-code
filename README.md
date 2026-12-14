@@ -38,7 +38,7 @@ window.T2={Noun:'Apartments',path:'/apartments',domain:'',map:{name:'',addr:'',l
 window.T2PROMO={text:'',terms:'',start:'',end:'',cta:''};
 ```
 
-- `T2S`: required `pri`, `acc`, `paper`, `font`. Optional `priDk`, `accLt`, `accDk`, `paperDk`, `field`, `shd` (derived when left out), `fontUrl`, `w`, `preset` (`modern` or `classic`) and `vars` (any `--t2-*` variable, applied after the preset).
+- `T2S`: required `pri`, `acc`, `paper`, `font`. Optional `priDk`, `accLt`, `accDk`, `paperDk`, `field`, `shd` (derived when left out), `ink` (near-black text for color surfaces; derived from the primary when left out), `fontUrl`, `w`, `preset` (see Vibe system) and `vars` (any `--t2-*` variable, applied after the preset).
 - `T2`: `Noun`, `path` (Apartments page), `domain` (no www), `map` (empty `addr` = no branded map; `hide` = names the map never labels). `map.pois` (optional) = `{'Place name':[lng,lat]}`: each name that matches a Neighborhood place list item gets a pin on that map, and hovering either highlights the other. `map.trails` (optional) = `{'Name in the place list':['Name in Mapbox map data']}` highlights that trail on the map, linked to its list item the same way. Use a trail id from the built-in library (drawn at every zoom; currently `'sioux-falls'`, from OpenStreetMap), e.g. `{'Sioux Falls Bike Trail':'sioux-falls'}`, or an array of names in Mapbox's map data (only drawn when zoomed in to street level).
 - Links to other websites (any host other than the page's own or `T2.domain`) always open in a new tab with `rel="noopener noreferrer"`. `mailto:`, `tel:` and on-site links are left alone.
 - `map.poiInfo` (optional) = `{'Place name':'One or two sentence description'}`: shown in the place card when a visitor clicks a Neighborhood place. Drive and walk times come from Mapbox automatically (walk time only when it is 20 minutes or less).
@@ -74,7 +74,7 @@ Each site's `window.T2S` (in its T2Settings script) picks a starting preset, the
 
 | Setting | Values | What it changes |
 |---|---|---|
-| `preset` | `modern` (default), `classic`, `editorial`, `warm`, `bold` | Starting bundle of the dials below, plus corner radii, button case and shadows |
+| `preset` | `modern` (default), `classic`, `editorial`, `warm`, `bold`, `metro`, `signal` | Starting bundle of the dials below, plus corner radii, button case and shadows |
 | `corners` | `round`, `soft`, `square` | Radius of cards, images and frames |
 | `buttons` | `pill`, `soft`, `square` | Button shape |
 | `headings` | a number like `1.08`, or `{scale, track, case}` | Heading size, letter spacing (`track` multiplies the default tightening), `case:'uppercase'` |
@@ -82,7 +82,8 @@ Each site's `window.T2S` (in its T2Settings script) picks a starting preset, the
 | `cards` | `flat`, `outlined`, `elevated` | Place, amenity and other info cards |
 | `rhythm` | `tinted`, `white`, `deep` | Background of the tinted sections (amenities, FAQs, fees). `tinted` and `deep` mix the primary color into the paper color so bands read as the brand |
 | `motion` | `full`, `calm`, `none` | Hero entrance and hover motion |
-| `layout.hero` | `split` (default), `full`, `centered` | Home hero: photo beside text, full-bleed photo behind text, or centered text over a wide photo |
+| `surface` | `brand` (default), `accent` | Which color fills the loud surfaces: primary buttons, the header Apply button, form buttons, the slab/index hero panel and the CTA band. `accent` paints them in the accent color with black or white text picked by contrast (`--t2-acc-ink`) |
+| `layout.hero` | `split` (default), `full`, `centered`, `index`, `slab` | Home hero: photo beside text, full-bleed photo behind text, centered text over a wide photo, color panel beside a photo bleeding right (`index`), or a full-width photo with a solid color slab over its lower left holding the name, buttons and facts (`slab`; the slab sits above the photo on phones) |
 | `layout.hood` | `beside` (default), `stacked` | Neighborhood: map beside the lists or above them |
 | `layout.gallery` | `varied` (default), `grid` | Home gallery: featured layout or an even grid |
 | `layout.fees` | `cards` (default), `stacked` | Fees: side by side or one column |
@@ -100,7 +101,7 @@ Each site's `window.T2S` (in its T2Settings script) picks a starting preset, the
 | `layout.photo` | `auto` (default), `nearby`, `faqs`, `cta`, `none` | Home section shown over a photo with a primary-color wash. `auto` uses the FAQ teaser unless it sits next to a dark section, otherwise the neighborhood teaser. `T2S.photo` picks the photo: a gallery number (1-4) or an image URL; default is the hero photo |
 | `layout.art` | `apartments`, `townhomes`, `houses`, `none` | House-row skyline drawn in the site's colors: on the Home page only, on top of the footer (an easter egg). Default: `townhomes` when `T2.Noun` is Townhomes, `houses` on warm, else `apartments`. Each site gets its own row (seeded from its colors and name); windows use the light accent |
 | `art` (on `T2S`) | URL of the property's footer building SVG | Draws that building, centred, in the Home footer skyline (same colors as the generic row). `data-t2-setting` on the SVG root picks the surroundings: `downtown`, `open`, or default houses and trees. Without it the generic row stays |
-| `layout.mark` | `roof` (default), `bar` (editorial default), `gables`, `window`, `door`, `key`, `diamond`, `dots`, `sprig`, `sunrise`, `chevrons`, `skyline`, `wave`, `brick`, `star`, `none` | Small mark above section headings, in the accent color. Give every site its own mark (no two live sites share one) |
+| `layout.mark` | `roof` (default), `bar` (editorial default), `gables`, `window`, `door`, `key`, `diamond`, `dots`, `sprig`, `sunrise`, `chevrons`, `skyline`, `wave`, `brick`, `star`, `index`, `tag`, `none` | Small mark above section headings, in the accent color. Give every site its own mark (no two live sites share one) |
 | `words.plans` | `short` (1 Bed), `medium` (1 Bedroom), `long` (One Bedroom) | Floor plan card names and their "See … Plans" buttons. When two plans share a bedroom count, every card in that set names its baths too, in the same style (1 Bed, 1 Bath / 1 Bedroom, 1 Bathroom / One Bedroom, One Bathroom). Names that don't read like a bedroom count are left alone. |
 | `layout.order` | list, for example `['amenities','plans']` | Home section order: any of `plans`, `amenities`, `neighborhood`, `faqs`, `reviews`, `gallery`; listed sections move, in that order, to where the first of them was |
 
@@ -113,8 +114,12 @@ Each preset (except modern) also picks section layouts, so two sites on differen
 | editorial | plan names long, hero full, gallery grid, plans rows, amenities showcase, features spotlight, nearby panel, FAQs inline, reviews quote, CTA minimal, strip light, divider line |
 | warm | plan names medium, hero centered, plans cards, amenities showcase, features cards, nearby plain, FAQs stack, reviews light, CTA overlay |
 | bold | plan names short, hero full, plans cards, amenities checklist, features spotlight, nearby plain, FAQs inline, reviews dark, CTA band |
+| metro | plan names long, hero index, gallery strip, plans cards, amenities checklist, features spotlight, nearby panel, FAQs inline, reviews quote, CTA minimal, strip dark, mark index |
+| signal | plan names short, surface accent, hero slab, gallery grid, plans cards, amenities checklist, features cards, nearby plain, FAQs split, reviews light, CTA band, strip dark, mark tag |
 
-Presets: **modern** is soft and rounded with glass effects; **classic** is crisp with small radii and caps buttons; **editorial** is square, airy, outlined cards, white sections, larger tighter headings, calm motion; **warm** is extra rounded with soft lifted cards; **bold** is medium radii, caps buttons, larger tighter headings, deeper section tint, compact spacing.
+Presets: **modern** is soft and rounded with glass effects; **classic** is crisp with small radii and caps buttons; **editorial** is square, airy, outlined cards, white sections, larger tighter headings, calm motion; **warm** is extra rounded with soft lifted cards; **bold** is medium radii, caps buttons, larger tighter headings, deeper section tint, compact spacing; **metro** is square, numbered and spec-sheet like; **signal** is loud and matter-of-fact: near-square corners, the accent color as a solid surface (slab hero, buttons, CTA band), black type on it, 2px black outlines on plan and amenity cards with an accent top bar, a solid square heading mark, caps labels and a near-black "Life at" strip. Pair signal with a dark neutral primary so the accent is the only loud color.
+
+**Adding a preset:** add an entry to `PR` in t2.js (radii, button case, dials, `lay` section layouts, optional `surface` and `tone`), then put its CSS in one block at the end of t2.css scoped to `html[data-t2-preset=<name>]`. New hero, mark or gallery layouts get their own `data-t2-hero`/`data-t2-mark`/`data-t2-gallery` value so any preset can reuse them, and colored surfaces should use `--t2-acc-ink`, `--t2-pri-ink` and `--t2-dk-ink` for text instead of hard-coded white. Add the preset to the tables above.
 
 Example: `window.T2S={pri:'#2f4a3a',acc:'#c9a46a',paper:'#f6f2ea',font:'...',preset:'warm',buttons:'soft',layout:{hero:'centered',gallery:'grid'}}`
 
