@@ -85,7 +85,7 @@ html.t2-scrolled .navbar{border-bottom-color:var(--t2-line);box-shadow:var(--t2-
 .t2-band-cta:hover{background:var(--t2-acc-dk)}
 .navbar .button.nav-tour-cta{white-space:nowrap}
 @media (max-width:767px){.navbar .brand-logo{height:48px!important}.navbar .button.nav-call-cta,.navbar .button.nav-tour-cta:not([href*="apply"]){display:none!important}.navbar .button.nav-tour-cta{height:40px;padding:0 14px!important;font-size:14px!important}.navbar .nav-container{gap:8px}.navbar .w-nav-brand{min-width:0;flex:0 1 auto}}
-@media (max-width:479px){.navbar .brand-logo{height:40px!important;max-width:calc(100vw - 196px);object-fit:contain;object-position:left center}.navbar .button.nav-tour-cta{padding:0 12px!important}}
+@media (max-width:479px){.navbar .brand-logo{height:40px!important;max-width:calc(100vw - 222px);object-fit:contain;object-position:left center}.navbar .button.nav-tour-cta{padding:0 12px!important}}
 .t2-wrap{max-width:var(--t2-max);margin:0 auto}
 .t2-sec{padding:calc(clamp(72px,9vw,124px)*var(--t2-sp,1)) var(--t2-pad);background:#fff;font-family:var(--t2-sans);color:var(--t2-ink)}
 .t2-h1,.t2-h2{font-family:var(--t2-disp);font-weight:var(--t2-disp-w);color:var(--t2-navy);margin:0;letter-spacing:calc(-.012em*var(--t2-tk));text-transform:var(--t2-hcase,none)}
